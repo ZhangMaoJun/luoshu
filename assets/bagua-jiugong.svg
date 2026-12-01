@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" font-family="Georgia, 'Songti SC', 'Noto Serif CJK SC', 'Source Han Serif SC', serif">
+  <rect width="600" height="600" fill="#ffffff"/>
+
+  <circle cx="300" cy="300" r="248" fill="none" stroke="#e2e8f0" stroke-width="1.2"/>
+  <circle cx="300" cy="300" r="178" fill="none" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- 辐射线只画外环一段，避免穿过文字 -->
+  <g stroke="#e2e8f0" stroke-width="1.2">
+    <line x1="300" y1="115" x2="300" y2="56"/>
+    <line x1="431" y1="169" x2="472" y2="128"/>
+    <line x1="485" y1="300" x2="544" y2="300"/>
+    <line x1="431" y1="431" x2="472" y2="472"/>
+    <line x1="300" y1="485" x2="300" y2="544"/>
+    <line x1="169" y1="431" x2="128" y2="472"/>
+    <line x1="115" y1="300" x2="56" y2="300"/>
+    <line x1="169" y1="169" x2="128" y2="128"/>
+  </g>
+
+  <!-- 中心 -->
+  <circle cx="300" cy="300" r="60" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
+  <text x="300" y="293" text-anchor="middle" font-size="14" fill="#64748b">中宫</text>
+  <text x="300" y="328" text-anchor="middle" font-size="34" fill="#475569">5</text>
+
+  <!-- 八方：卦名 + 数（半径 128 的环带，不压线） -->
+  <g text-anchor="middle" font-size="24" fill="#1f2937">
+    <text x="300" y="180">离<tspan font-size="16" fill="#b91c1c" dx="3">9</tspan></text>
+    <text x="391" y="218">坤<tspan font-size="16" fill="#64748b" dx="3">2</tspan></text>
+    <text x="428" y="308">兑<tspan font-size="16" fill="#64748b" dx="3">7</tspan></text>
+    <text x="391" y="398">乾<tspan font-size="16" fill="#64748b" dx="3">6</tspan></text>
+    <text x="300" y="436">坎<tspan font-size="16" fill="#64748b" dx="3">1</tspan></text>
+    <text x="209" y="398">艮<tspan font-size="16" fill="#64748b" dx="3">8</tspan></text>
+    <text x="172" y="308">震<tspan font-size="16" fill="#64748b" dx="3">3</tspan></text>
+    <text x="209" y="218">巽<tspan font-size="16" fill="#64748b" dx="3">4</tspan></text>
+  </g>
+
+  <!-- 外圈方位 -->
+  <g text-anchor="middle" font-size="13" fill="#94a3b8">
+    <text x="300" y="34">南</text>
+    <text x="492" y="114">西南</text>
+    <text x="572" y="306">西</text>
+    <text x="492" y="498">西北</text>
+    <text x="300" y="578">北</text>
+    <text x="108" y="498">东北</text>
+    <text x="28" y="306">东</text>
+    <text x="108" y="114">东南</text>
+  </g>
+</svg>
